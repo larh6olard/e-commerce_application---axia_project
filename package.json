@@ -1,0 +1,37 @@
+{
+  "name": "e-commerce-application",
+  "version": "1.0.0",
+  "description": "E-commerce backend application where users can browse products, add them to a cart and make features. Admin users can manage product listings, view orders and update order statuses. Added additional features like robust backend with clean layering, full error handling, model relationships, and transactional checkout",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "product",
+    "cart",
+    "purchase",
+    "order"
+  ],
+  "author": "Habeeb Lasisi",
+  "type": "module",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "compression": "^1.8.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.18.0",
+    "morgan": "^1.10.1",
+    "slugify": "^1.6.6"
+  }
+}
